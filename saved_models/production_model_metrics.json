@@ -1,0 +1,24 @@
+{
+  "dataset": "train_data.csv",
+  "trained_at_utc": "2026-10-30T16:36:56.852276+00:00",
+  "training_rows": 1912220,
+  "test_rows": 478055,
+  "input_features": 41,
+  "manual_features": 8,
+  "threshold": 0.5,
+  "epochs": 3,
+  "batch_size": 4096,
+  "device": "cpu",
+  "live_model_metrics": {
+    "accuracy": 0.995712,
+    "precision": 0.918315,
+    "recall": 0.979275,
+    "f1": 0.947816
+  },
+  "manual_model_metrics": {
+    "accuracy": 0.992051,
+    "precision": 0.835473,
+    "recall": 0.996318,
+    "f1": 0.908834
+  }
+}
